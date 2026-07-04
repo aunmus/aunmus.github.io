@@ -80,7 +80,11 @@ export const profile = {
       href: '/nissar_cv.pdf',
       variant: 'cv',
     },
-    { label: 'Email', href: 'mailto:nissar2945@gmail.com', variant: 'email' },
+    {
+    label: 'Email',
+    href: 'https://mail.google.com/mail/?view=cm&fs=1&to=nissar2945@gmail.com',
+    variant: 'email',
+  },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/nissar-hussain-282abb1a7/', variant: 'linkedin' },
   ] satisfies ProfileLink[],
 }
