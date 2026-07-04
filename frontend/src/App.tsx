@@ -416,7 +416,6 @@ export default function App() {
                   title={publication.title}
                   image={publication.image}
                   imageAlt={publication.imageAlt}
-                  images={publication.images}
                   variant="card"
                 />
                 <div className="publication-card-body">
@@ -482,7 +481,6 @@ export default function App() {
                     title={publication.title}
                     image={publication.image}
                     imageAlt={publication.imageAlt}
-                    images={publication.images}
                     variant="archive"
                   />
                   <div className="archive-main">
